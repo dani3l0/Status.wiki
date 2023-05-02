@@ -18,6 +18,7 @@ This list will definitely not work
 ## Back-end
 - [ ] Extract S.M.A.R.T. information
 - [ ] Get disk IO
+- [ ] Easier debugging?
 
 ## Wikis?
 - [ ] Definitely more :smiley: emojis
