@@ -23,6 +23,7 @@ This list will definitely not work
 ## Wikis?
 - [ ] Definitely more :smiley: emojis
 - [ ] Add more information to `Config` section
+- [ ] Replace that disgusting preview photo with something another
 
 ## This is nice
 - [ ] Make Status as a single binary executable
