@@ -14,6 +14,7 @@ This list will definitely not work
 - [ ] Progress bar redesign (current looks bad)
 - [ ] Redesign main page
 - [ ] Charts :imp: 
+- [ ] Catch errors and pass them to user for easier debug :>
 
 ## Back-end
 - [ ] Extract S.M.A.R.T. information
