@@ -2,13 +2,13 @@
 
 Status can be configured in multiple ways:
 
-1. **Command line arguments** - the most important and will override everything.
+1. :desktop_computer: **Command line arguments** - the most important and will override everything.
 
-2. **Environment variables** - will override configuration file.
+2. :national_park: **Environment variables** - will override configuration file.
 
-3. **Configuration file** - the least important, overrides default configuration only.
+3. :memo: **Configuration file** - the least important, overrides default configuration only.
 
-It's good not to mix them. Use `--help` for more information.
+It's good not to mix them (but you can). Use `--help` for more information.
 
 
 ## Keys naming
