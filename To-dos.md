@@ -22,7 +22,7 @@ This list will definitely not work
 - [ ] Easier debugging?
 
 ## Wikis?
-- [ ] Definitely more :smiley: emojis
+- [x] Definitely more :smiley: emojis
 - [ ] Add more information to `Config` section
 - [ ] Replace that disgusting preview photo with something another
 
